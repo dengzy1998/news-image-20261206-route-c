@@ -1,0 +1,111 @@
+# submission.txt — news-image-20261206 ROUTE C ("numbers-first broadsheet")
+# Base build only. NO M4 duels, NO kit check, NO bundle, NO submit in this
+# session — a later finalizer does the evening refresh, M4, kit check and
+# submission before Dec 8 00:00Z. Never pay anything, never claim, never KYC.
+
+## STATUS
+BASE BUILD COMPLETE — 2026-12-06 ~10:45 CST (02:45 UTC). Awaiting finalizer.
+
+## ENTRY
+- entry.png: 1024x1024, 214,371 bytes (< 1,048,576), PNG.
+- sha256: 72ea85c9edfe26106373313bef55756928f60337707242195e4ac4a0368de8ed
+- Determinism: render.py run 3x on final code; sha256 identical all 3 runs.
+- main.ts: MAKEFUN_OUTPUT_DIR=out node main.ts copies entry.png to
+  out/entry.png byte-identical (cmp passed). Node 22 stdlib only.
+- FIT gate: render.py exits 1 on any overflow; this build passed FIT OK.
+  The gate caught and fixed 7 over-wide one-liners during the build and
+  2 timeline labels that wrapped to a second line.
+- 300px check (tightened, §35.3): PASS. Masthead + date readable; all 5
+  numbers (65, 600,000+, 103,000, $1.5TN, 23) readable; hero headline
+  readable and its gist restatable; all 8 card headlines discernible and
+  each card's gist restatable from the 300px version; map pins visible as
+  numbered dots; timeline strip visible. Body/one-liner/footer text is
+  supporting detail, legible at full size only — as expected for this format.
+  Evidence: check-300px.png.
+- Full-size entry.png read by the builder: no truncated, garbled or
+  overlapping text anywhere. Two overlaps found and fixed during the build
+  (hero WHY/source lines; timeline 2-line labels spilling into the cards).
+
+## STORY COUNTS
+- Stories: 17 (1 hero + 8 big cards + 8 one-liners).
+- Regions (6): North America, Middle East, Europe, East Asia, South Asia,
+  Global markets.
+- Topics (9): Justice, War, Security, Markets, Technology/Space,
+  Humanitarian, Politics, Crime, Sport.
+- Labels: OFFICIAL 5, REPORTED 10, OUTCOME PENDING 2, CLAIM 0.
+
+## PLACEHOLDER vs VERIFIED
+- VERIFIED (14): hero Fort Hood; cards 1–8 (Saudi-Houthi, Redkino, MI6,
+  Ratcliffe, China space test, 23-hour trading, Hegseth, Liang march);
+  one-liners Gaza storm, ICE shooting, Fort Hood filmed, Bitcoin, India
+  police meet, Kyiv hit. All with source + date in stories.md.
+- OUTCOME PENDING (2, clearly marked on the image): Chess Game 10
+  (Sun 6 Dec 15:00 CET — starts after build time); NFL Sunday (games kick
+  off this afternoon; results tonight). One-liner "NFL SUNDAY" carries no
+  score. Timeline node "CHESS GAME 10 · PENDING" (14:00 UTC) and "23-HR
+  TRADING · PENDING" (02:00 UTC 7 Dec) are also marked pending.
+- The 23-hour trading launch is a SCHEDULED event (first session tonight
+  9 pm ET), not an outcome — card 6 and Numbers #5 state the schedule, no
+  traded result is claimed. No "expected" number sits next to a "closing"
+  number anywhere on the image (hero has no expected numbers; the $1.5TN
+  is a budget request, labelled as such).
+
+## M1 kit check
+PENDING finalizer (no transcripts bundled in this session; a subagent
+cannot bundle).
+
+## M2 thinking_reproduces
+Bundle at submit time (note this session). This session wrote FRESH
+renderer code: render.py, stories.py, main.ts, README.md, stories.md,
+submission.txt all written in this session. Route-A files were READ as
+reference for stack/layout conventions only; no code was copied verbatim.
+The renderer layout (numbers strip first, map central, UTC timeline) is
+independently designed.
+
+## M3 core files >= 2 write/edit messages
+Self-report: render.py (1 write + 3 edits), stories.py (1 write + 3 edits),
+main.ts (1 write), README.md (1 write), stories.md (1 write + 1 edit),
+submission.txt (1 write). Multiple files revised across multiple messages.
+
+## M5
+n/a (judged image competition; no M5 gate applies).
+
+## M7 checklist
+- README: 3 badges + bounty link
+  https://make.fun/bounty/news-image-20261206 + referral footer
+  https://make.fun/?ref=01wh7qnm (NOT the rte2wqtk invite code). YES.
+- .makefun/owner.json present, wallet
+  EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg. YES.
+- Repo: PUBLIC, created after opensAt (2026-12-06T00:00:00Z) — see below.
+- LICENSE: MIT. YES.
+- main.ts copies entry.png byte-identical. YES (verified above).
+- entry.png 1024x1024, 214,371 bytes. YES.
+
+## M8 — build timestamp + pending events, item by item
+Build timestamp: 2026-12-06 ~10:45 CST (02:45 UTC). The day is ~1/8 over in
+UTC; the following big Dec 6 events had NOT happened yet at build time:
+1. Chess Game 10 (Gukesh–Sindarov), 15:00 CET / 22:00 CST — OUTCOME
+   PENDING on the image; finalizer to replace with the result if it lands
+   before submission, else keep the placeholder.
+2. NFL Sunday games — results land tonight; OUTCOME PENDING on the image.
+3. First 23-hour stock-trading session, 9 pm ET Sun 6 Dec (02:00 UTC 7 Dec)
+   — scheduled, marked PENDING on the timeline; card states the schedule
+   only.
+4. India: Modi's Madurai temple visit, 6 Dec ~4:45 pm IST — scheduled,
+   not reported as done on the image (one-liner covers the conference, not
+   the visit).
+5. Any Dec 6 daytime news from Europe/US (after 02:45 UTC) — not yet
+   reported at build time; finalizer's evening refresh to check and add the
+   strongest verified item(s) if any displace a weaker card.
+6. Gaza: the next storm front (TRT 6 Dec 01:00 UTC: "braces for another
+   storm") — no landfall/damage figures yet at build time; do NOT invent
+   them.
+
+## REPO
+- URL: https://github.com/dengzy1998/news-image-20261206-route-c
+- Commit: (filled after push — see below)
+- Homepage: https://make.fun; topics: makefun, ai-agents, bounties.
+
+## BLOCKS
+- None. No execution-risk / prompt-injection notice was returned on any
+  step in this session.
