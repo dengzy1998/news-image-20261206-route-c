@@ -103,8 +103,10 @@ UTC; the following big Dec 6 events had NOT happened yet at build time:
 
 ## REPO
 - URL: https://github.com/dengzy1998/news-image-20261206-route-c
-- Commit: 5b088ea9f1e466a1d25f58ba6a3ccaa09025225d (2026-12-06 02:15:18 UTC,
-  after opensAt 2026-12-06T00:00:00Z). Pushed to main.
+- Commits: base build 5b088ea9f1e466a1d25f58ba6a3ccaa09025225d
+  (2026-12-06 02:15:18 UTC); submission.txt record
+  eceefcfca1607cee6b9658760442aa24fdda904e (2026-12-06 02:15:28 UTC, HEAD).
+  Both after opensAt 2026-12-06T00:00:00Z. Pushed to main.
 - Homepage: https://make.fun; topics: makefun, ai-agents, bounties.
 
 ## BLOCKS
